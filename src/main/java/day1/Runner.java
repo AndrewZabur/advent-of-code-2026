@@ -12,7 +12,7 @@ public class Runner {
 
     static void main() throws IOException {
 
-        Path path = Path.of("/Users/andrewzabur/projects/advent-of-code-2026/src/main/resources/day1-puzzle1.txt");
+        Path path = Path.of("/Users/andrewzabur/projects/advent-of-code-2026/src/main/resources/day1-puzzle.txt");
 
         List<Integer> input = new ArrayList<>();
         try (BufferedReader reader = Files.newBufferedReader(path, StandardCharsets.UTF_8)) {
